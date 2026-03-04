@@ -1,0 +1,423 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.96,0:00:08.80,Default,,0,0,0,,[growling]
+Dialogue: 0,0:00:14.44,0:00:16.00,Default,,0,0,0,,Do not fear, Bishka.
+Dialogue: 0,0:00:16.08,0:00:17.48,Default,,0,0,0,,I have come to help you.
+Dialogue: 0,0:00:17.56,0:00:19.04,Default,,0,0,0,,[growling]
+Dialogue: 0,0:00:25.20,0:00:26.60,Default,,0,0,0,,He steals our catch.
+Dialogue: 0,0:00:26.68,0:00:28.16,Default,,0,0,0,,Get him!
+Dialogue: 0,0:00:33.40,0:00:34.60,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:38.12,0:00:40.24,Default,,0,0,0,,Please, I do not\Nwish to hurt anyone.
+Dialogue: 0,0:00:41.04,0:00:43.24,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:00:43.32,0:00:45.08,Default,,0,0,0,,He does not wish to hurt us.
+Dialogue: 0,0:00:45.16,0:00:46.12,Default,,0,0,0,,No, my friend.
+Dialogue: 0,0:00:46.20,0:00:47.88,Default,,0,0,0,,It is you will feel pain,
+Dialogue: 0,0:00:47.96,0:00:49.24,Default,,0,0,0,,and this is something we do
+Dialogue: 0,0:00:49.32,0:00:50.76,Default,,0,0,0,,quite well.
+Dialogue: 0,0:00:50.92,0:00:53.20,Default,,0,0,0,,While you have the chance,
+Dialogue: 0,0:00:53.29,0:00:54.29,Default,,0,0,0,,run!
+Dialogue: 0,0:00:55.16,0:00:57.28,Default,,0,0,0,,|t iS you!
+Dialogue: 0,0:00:57.36,0:01:00.00,Default,,0,0,0,,Argh!
+Dialogue: 0,0:01:03.60,0:01:05.72,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:01:07.00,0:01:11.36,Default,,0,0,0,,{\i1}IJ' When there's trouble\Nyou know who to call N{\i0}
+Dialogue: 0,0:01:11.44,0:01:12.40,Default,,0,0,0,,{\i1}IJ' Teen Titans! H'{\i0}
+Dialogue: 0,0:01:12.49,0:01:17.05,Default,,0,0,0,,{\i1}IJ' From their tower\Nthey can see it all N{\i0}
+Dialogue: 0,0:01:17.12,0:01:18.40,Default,,0,0,0,,{\i1}IJ' Teen Titans! H'{\i0}
+Dialogue: 0,0:01:18.48,0:01:21.20,Default,,0,0,0,,{\i1}IJ' When there's evil\Non the attack N'{\i0}
+Dialogue: 0,0:01:21.28,0:01:23.88,Default,,0,0,0,,{\i1}IJ' you can rest knowing\Nthey got your back IJ'{\i0}
+Dialogue: 0,0:01:23.96,0:01:28.20,Default,,0,0,0,,{\i1}IJ' 'cause when the world\Nneeds heroes on patrol H'{\i0}
+Dialogue: 0,0:01:28.28,0:01:30.72,Default,,0,0,0,,{\i1}N Teen Titans go! IJ'{\i0}
+Dialogue: 0,0:01:32.12,0:01:36.52,Default,,0,0,0,,{\i1}IJ' With their superpowers\Nthey unite N{\i0}
+Dialogue: 0,0:01:36.60,0:01:37.72,Default,,0,0,0,,{\i1}IJ' Teen Titans! H'{\i0}
+Dialogue: 0,0:01:37.80,0:01:42.20,Default,,0,0,0,,{\i1}IJ' Never met a villain\Nthat they liked H'{\i0}
+Dialogue: 0,0:01:42.28,0:01:43.48,Default,,0,0,0,,{\i1}IJ' Teen Titans! H'{\i0}
+Dialogue: 0,0:01:43.56,0:01:46.20,Default,,0,0,0,,{\i1}IJ' They've got the bad guys\Non the run N{\i0}
+Dialogue: 0,0:01:46.28,0:01:48.92,Default,,0,0,0,,{\i1}IJ' They never stop\Ntill thejob gets done N{\i0}
+Dialogue: 0,0:01:49.00,0:01:53.32,Default,,0,0,0,,{\i1}IJ' 'cause when the world\Nis losing all control N'{\i0}
+Dialogue: 0,0:01:53.40,0:01:55.16,Default,,0,0,0,,{\i1}N Teen Titans go! IJ'{\i0}
+Dialogue: 0,0:01:57.24,0:01:58.92,Default,,0,0,0,,{\i1}w: 1, 2, 3, 4, go! w{\i0}
+Dialogue: 0,0:01:59.00,0:02:00.40,Default,,0,0,0,,{\i1}IJ' Teen Titans! H'{\i0}
+Dialogue: 0,0:02:07.88,0:02:08.84,Default,,0,0,0,,The signal we got must've
+Dialogue: 0,0:02:08.92,0:02:10.48,Default,,0,0,0,,been a distress call.
+Dialogue: 0,0:02:11.52,0:02:13.08,Default,,0,0,0,,We are too late.
+Dialogue: 0,0:02:13.16,0:02:14.32,Default,,0,0,0,,Fan out.
+Dialogue: 0,0:02:14.40,0:02:15.60,Default,,0,0,0,,We need to find someone who can
+Dialogue: 0,0:02:15.68,0:02:16.80,Default,,0,0,0,,tell us what happened.
+Dialogue: 0,0:02:18.20,0:02:19.16,Default,,0,0,0,,Brrr.
+Dialogue: 0,0:02:19.24,0:02:20.64,Default,,0,0,0,,Can't we do that from inside the
+Dialogue: 0,0:02:20.72,0:02:23.40,Default,,0,0,0,,T-ship where it's warm?
+Dialogue: 0,0:02:23.48,0:02:24.96,Default,,0,0,0,,[Raven]\NOver here.
+Dialogue: 0,0:02:28.24,0:02:29.52,Default,,0,0,0,,It's safe now.
+Dialogue: 0,0:02:29.60,0:02:30.84,Default,,0,0,0,,You can come out.
+Dialogue: 0,0:02:30.92,0:02:32.76,Default,,0,0,0,,In this forsaken place, it is
+Dialogue: 0,0:02:32.84,0:02:33.84,Default,,0,0,0,,never safe.
+Dialogue: 0,0:02:33.92,0:02:35.20,Default,,0,0,0,,Forgive them.
+Dialogue: 0,0:02:35.28,0:02:36.88,Default,,0,0,0,,We are wary of strangers.
+Dialogue: 0,0:02:37.20,0:02:38.16,Default,,0,0,0,,Who did this?
+Dialogue: 0,0:02:38.28,0:02:40.52,Default,,0,0,0,,I dare not speak his name.
+Dialogue: 0,0:02:40.60,0:02:41.96,Default,,0,0,0,,He was once one of us...
+Dialogue: 0,0:02:42.12,0:02:44.88,Default,,0,0,0,,But now an abomination.
+Dialogue: 0,0:02:44.96,0:02:46.16,Default,,0,0,0,,When he returns, it is only to
+Dialogue: 0,0:02:46.24,0:02:47.64,Default,,0,0,0,,cause more suffering.
+Dialogue: 0,0:02:53.40,0:02:54.52,Default,,0,0,0,,Oh!
+Dialogue: 0,0:02:56.48,0:02:58.92,Default,,0,0,0,,She's not from around here.
+Dialogue: 0,0:02:59.00,0:03:01.56,Default,,0,0,0,,Take or you catch cold.
+Dialogue: 0,0:03:01.64,0:03:03.84,Default,,0,0,0,,We will find the\None who does this.
+Dialogue: 0,0:03:03.92,0:03:05.36,Default,,0,0,0,,He will be stopped.
+Dialogue: 0,0:03:05.44,0:03:08.68,Default,,0,0,0,,[rumbling, chattering]
+Dialogue: 0,0:03:08.76,0:03:09.80,Default,,0,0,0,,He returns.
+Dialogue: 0,0:03:09.96,0:03:11.96,Default,,0,0,0,,Not if we get to him first.
+Dialogue: 0,0:03:12.04,0:03:13.76,Default,,0,0,0,,Titans, let's move!
+Dialogue: 0,0:03:20.40,0:03:22.64,Default,,0,0,0,,C-c-can I borrow that?
+Dialogue: 0,0:03:26.08,0:03:28.04,Default,,0,0,0,,This is fake fur, right?
+Dialogue: 0,0:03:36.60,0:03:38.12,Default,,0,0,0,,I've got zero visibility.
+Dialogue: 0,0:03:38.28,0:03:39.72,Default,,0,0,0,,Switching to instruments only.
+Dialogue: 0,0:03:39.88,0:03:40.96,Default,,0,0,0,,Just go easy.
+Dialogue: 0,0:03:41.04,0:03:42.28,Default,,0,0,0,,We have to find this outcast.
+Dialogue: 0,0:03:47.84,0:03:48.80,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:54.16,0:03:55.36,Default,,0,0,0,,Everyone, outside!
+Dialogue: 0,0:04:02.44,0:04:03.56,Default,,0,0,0,,Oh.
+Dialogue: 0,0:04:04.24,0:04:06.20,Default,,0,0,0,,[growling]
+Dialogue: 0,0:04:20.60,0:04:21.96,Default,,0,0,0,,We got it.
+Dialogue: 0,0:04:24.36,0:04:25.36,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:04:26.52,0:04:28.52,Default,,0,0,0,,You are mistaken.
+Dialogue: 0,0:04:35.12,0:04:36.84,Default,,0,0,0,,Something is messing\Nup my sensors.
+Dialogue: 0,0:04:36.92,0:04:39.00,Default,,0,0,0,,I can't get a lock on him.
+Dialogue: 0,0:04:39.08,0:04:41.52,Default,,0,0,0,,{\i1}Azarath, metrion, zinthos!{\i0}
+Dialogue: 0,0:04:44.52,0:04:45.64,Default,,0,0,0,,You know, you could've done
+Dialogue: 0,0:04:45.72,0:04:47.04,Default,,0,0,0,,this when we landed.
+Dialogue: 0,0:04:50.72,0:04:51.80,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:04:51.88,0:04:54.08,Default,,0,0,0,,I just fixed that engine!
+Dialogue: 0,0:04:54.16,0:04:55.28,Default,,0,0,0,,He's not here.
+Dialogue: 0,0:04:55.36,0:04:56.76,Default,,0,0,0,,Nice try, Raven.
+Dialogue: 0,0:04:56.84,0:04:58.72,Default,,0,0,0,,Don't be so sure.
+Dialogue: 0,0:05:03.36,0:05:04.40,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:07.12,0:05:08.76,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:15.64,0:05:17.04,Default,,0,0,0,,We can't touch that thing.
+Dialogue: 0,0:05:17.12,0:05:18.48,Default,,0,0,0,,We'll just have to\Nkeep trying.
+Dialogue: 0,0:05:18.56,0:05:19.56,Default,,0,0,0,,We need to surround it.
+Dialogue: 0,0:05:19.64,0:05:20.72,Default,,0,0,0,,No, Robin.
+Dialogue: 0,0:05:20.80,0:05:22.20,Default,,0,0,0,,We really can't touch it.
+Dialogue: 0,0:05:22.28,0:05:23.48,Default,,0,0,0,,I'm picking up radiation levels
+Dialogue: 0,0:05:23.56,0:05:24.56,Default,,0,0,0,,that are off the scale.
+Dialogue: 0,0:05:29.20,0:05:30.92,Default,,0,0,0,,Radiation cannot harm me.
+Dialogue: 0,0:05:36.92,0:05:38.88,Default,,0,0,0,,Starfire, wait!
+Dialogue: 0,0:05:52.76,0:05:54.12,Default,,0,0,0,,I'm going after her.
+Dialogue: 0,0:05:54.68,0:05:56.40,Default,,0,0,0,,You can't survive out there.
+Dialogue: 0,0:05:56.48,0:05:57.64,Default,,0,0,0,,Raven's right, Robin.
+Dialogue: 0,0:05:57.72,0:05:58.84,Default,,0,0,0,,The temperature's dropping fast.
+Dialogue: 0,0:05:58.92,0:05:59.96,Default,,0,0,0,,We have to find some shelter.
+Dialogue: 0,0:06:00.04,0:06:01.04,Default,,0,0,0,,She's lost.
+Dialogue: 0,0:06:01.12,0:06:02.12,Default,,0,0,0,,She needs our help.
+Dialogue: 0,0:06:02.36,0:06:03.32,Default,,0,0,0,,I know.
+Dialogue: 0,0:06:09.56,0:06:12.36,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:06:17.68,0:06:20.88,Default,,0,0,0,,[shivering]
+Dialogue: 0,0:06:24.60,0:06:25.96,Default,,0,0,0,,Robin.
+Dialogue: 0,0:06:37.28,0:06:38.56,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:41.32,0:06:44.40,Default,,0,0,0,,Robin, Cyborg, can you hear me?
+Dialogue: 0,0:06:44.48,0:06:46.04,Default,,0,0,0,,[statiC]
+Dialogue: 0,0:06:46.12,0:06:47.88,Default,,0,0,0,,What is this place?
+Dialogue: 0,0:06:47.96,0:06:49.92,Default,,0,0,0,,It is my home.
+Dialogue: 0,0:06:50.00,0:06:52.32,Default,,0,0,0,,You are okay?
+Dialogue: 0,0:06:52.48,0:06:53.72,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:06:53.84,0:06:55.36,Default,,0,0,0,,Why do you hold me captive?
+Dialogue: 0,0:06:55.52,0:06:56.92,Default,,0,0,0,,Explain yourself.
+Dialogue: 0,0:06:57.28,0:06:59.04,Default,,0,0,0,,Iam sorry to confuse.
+Dialogue: 0,0:06:59.12,0:07:00.52,Default,,0,0,0,,You are no prisoner here.
+Dialogue: 0,0:07:02.76,0:07:04.64,Default,,0,0,0,,My name is Red Star, and you may
+Dialogue: 0,0:07:04.72,0:07:05.80,Default,,0,0,0,,go at any time you wish.
+Dialogue: 0,0:07:10.52,0:07:12.80,Default,,0,0,0,,It is I who may not leave.
+Dialogue: 0,0:07:21.96,0:07:23.12,Default,,0,0,0,,[growling]
+Dialogue: 0,0:07:30.96,0:07:32.16,Default,,0,0,0,,She'll be fine, Robin.
+Dialogue: 0,0:07:32.24,0:07:33.52,Default,,0,0,0,,Starfire knows how to take care
+Dialogue: 0,0:07:33.61,0:07:34.57,Default,,0,0,0,,of herself.
+Dialogue: 0,0:07:34.64,0:07:36.24,Default,,0,0,0,,That doesn't mean I can't\Nworry.
+Dialogue: 0,0:07:36.32,0:07:37.68,Default,,0,0,0,,Tell me you found something.
+Dialogue: 0,0:07:37.76,0:07:39.88,Default,,0,0,0,,I have, but it's not\NStarfire.
+Dialogue: 0,0:07:39.96,0:07:41.88,Default,,0,0,0,,I'm picking up a massive\Nradiation source.
+Dialogue: 0,0:07:41.96,0:07:43.76,Default,,0,0,0,,Might be we can't locate\Nor communicate her.
+Dialogue: 0,0:07:43.96,0:07:45.00,Default,,0,0,0,,Take us there.
+Dialogue: 0,0:07:45.96,0:07:48.80,Default,,0,0,0,,Uh, guys, aren't you\Nforgetting something?
+Dialogue: 0,0:07:48.88,0:07:50.68,Default,,0,0,0,,Our warm, comfy ship?
+Dialogue: 0,0:07:50.76,0:07:52.12,Default,,0,0,0,,Our warm, comfy ship has a
+Dialogue: 0,0:07:52.20,0:07:53.40,Default,,0,0,0,,fried electrical system and a
+Dialogue: 0,0:07:53.48,0:07:54.44,Default,,0,0,0,,missing engine.
+Dialogue: 0,0:07:54.52,0:07:56.24,Default,,0,0,0,,We don't have time\Nto fix it now.
+Dialogue: 0,0:07:56.32,0:07:57.28,Default,,0,0,0,,Are you coming?
+Dialogue: 0,0:07:57.36,0:07:58.92,Default,,0,0,0,,Yeah, I'm coming, but I'm
+Dialogue: 0,0:07:59.00,0:08:00.92,Default,,0,0,0,,freezing my tail off.
+Dialogue: 0,0:08:06.68,0:08:07.84,Default,,0,0,0,,It's the same isotopic
+Dialogue: 0,0:08:07.92,0:08:08.88,Default,,0,0,0,,signature I got from that thing
+Dialogue: 0,0:08:08.96,0:08:10.12,Default,,0,0,0,,that attacked us.
+Dialogue: 0,0:08:10.20,0:08:12.80,Default,,0,0,0,,So, this is where\Nit came from.
+Dialogue: 0,0:08:12.88,0:08:14.88,Default,,0,0,0,,If it did, then that's only\Npart of the puzzle.
+Dialogue: 0,0:08:14.96,0:08:16.08,Default,,0,0,0,,Look.
+Dialogue: 0,0:08:20.52,0:08:21.72,Default,,0,0,0,,We better hurry.
+Dialogue: 0,0:08:21.80,0:08:23.64,Default,,0,0,0,,Another storm is moving in.
+Dialogue: 0,0:08:28.40,0:08:29.56,Default,,0,0,0,,I found you outside when my
+Dialogue: 0,0:08:29.64,0:08:31.84,Default,,0,0,0,,proximity alarm sounded.
+Dialogue: 0,0:08:32.80,0:08:34.80,Default,,0,0,0,,Iam most thankful for that,
+Dialogue: 0,0:08:34.88,0:08:37.52,Default,,0,0,0,,but why must you\Nisolate yourself?
+Dialogue: 0,0:08:37.60,0:08:39.28,Default,,0,0,0,,Do I have the germs?
+Dialogue: 0,0:08:39.85,0:08:41.93,Default,,0,0,0,,I mean no disrespect.
+Dialogue: 0,0:08:42.00,0:08:43.76,Default,,0,0,0,,Most people have\Ngreat fear of me.
+Dialogue: 0,0:08:44.56,0:08:46.48,Default,,0,0,0,,I have an energy within.
+Dialogue: 0,0:08:46.57,0:08:47.65,Default,,0,0,0,,It can be dangerous.
+Dialogue: 0,0:08:47.80,0:08:50.00,Default,,0,0,0,,I have no such fear, and you
+Dialogue: 0,0:08:50.08,0:08:51.20,Default,,0,0,0,,need not worry.
+Dialogue: 0,0:08:51.28,0:08:52.84,Default,,0,0,0,,My people are most resilient.
+Dialogue: 0,0:08:53.00,0:08:55.00,Default,,0,0,0,,Then I welcome\Nyou to my home.
+Dialogue: 0,0:08:56.76,0:08:58.48,Default,,0,0,0,,Please, I am most anxious to
+Dialogue: 0,0:08:58.56,0:09:01.96,Default,,0,0,0,,locate my friends,\Nbut my communicator...
+Dialogue: 0,0:09:02.04,0:09:03.48,Default,,0,0,0,,It has been damaged.
+Dialogue: 0,0:09:03.56,0:09:04.56,Default,,0,0,0,,Not damaged.
+Dialogue: 0,0:09:05.04,0:09:06.52,Default,,0,0,0,,It is this place.
+Dialogue: 0,0:09:06.60,0:09:08.76,Default,,0,0,0,,Radio signals will not pass\Nthrough these walls.
+Dialogue: 0,0:09:08.92,0:09:10.88,Default,,0,0,0,,Then I must go and\Nlook for them.
+Dialogue: 0,0:09:10.96,0:09:12.00,Default,,0,0,0,,You will assist me?
+Dialogue: 0,0:09:12.12,0:09:13.32,Default,,0,0,0,,Icannot
+Dialogue: 0,0:09:13.40,0:09:14.84,Default,,0,0,0,,It is not safe for me.
+Dialogue: 0,0:09:15.00,0:09:16.60,Default,,0,0,0,,If you speak of the creature,
+Dialogue: 0,0:09:16.68,0:09:18.48,Default,,0,0,0,,that is what we have\Ncome to apprehend.
+Dialogue: 0,0:09:18.88,0:09:20.36,Default,,0,0,0,,The village sends\Nyou to do this?
+Dialogue: 0,0:09:20.52,0:09:22.00,Default,,0,0,0,,Yes, they're most anxious to
+Dialogue: 0,0:09:22.09,0:09:23.13,Default,,0,0,0,,have him stopped.
+Dialogue: 0,0:09:24.88,0:09:26.88,Default,,0,0,0,,Then you have found him.
+Dialogue: 0,0:09:26.96,0:09:28.72,Default,,0,0,0,,Iam that creature.
+Dialogue: 0,0:09:30.28,0:09:31.40,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:31.48,0:09:33.40,Default,,0,0,0,,You must understand...
+Dialogue: 0,0:09:33.48,0:09:34.84,Default,,0,0,0,,What happened was an accident,
+Dialogue: 0,0:09:34.92,0:09:36.28,Default,,0,0,0,,and it was a long time ago.
+Dialogue: 0,0:09:36.44,0:09:37.68,Default,,0,0,0,,It was not.
+Dialogue: 0,0:09:37.76,0:09:39.16,Default,,0,0,0,,I have seen the destruction,
+Dialogue: 0,0:09:39.24,0:09:41.40,Default,,0,0,0,,and we faced you in\Nbattle just yesterday.
+Dialogue: 0,0:09:41.56,0:09:44.04,Default,,0,0,0,,No, this cannot be so.
+Dialogue: 0,0:09:44.12,0:09:45.20,Default,,0,0,0,,You must believe me.
+Dialogue: 0,0:09:45.28,0:09:47.40,Default,,0,0,0,,This is why I'm here alone,
+Dialogue: 0,0:09:47.48,0:09:48.92,Default,,0,0,0,,far from the city.
+Dialogue: 0,0:09:49.00,0:09:50.56,Default,,0,0,0,,It is so I do not hurt anyone.
+Dialogue: 0,0:09:51.04,0:09:52.40,Default,,0,0,0,,Could there be another?
+Dialogue: 0,0:09:52.48,0:09:53.88,Default,,0,0,0,,Someone else like you?
+Dialogue: 0,0:09:54.28,0:09:56.24,Default,,0,0,0,,Iam the only one\Nwho remains.
+Dialogue: 0,0:09:57.12,0:09:58.60,Default,,0,0,0,,I wish to believe you,
+Dialogue: 0,0:09:58.68,0:10:00.72,Default,,0,0,0,,but I must find my friends.
+Dialogue: 0,0:10:05.80,0:10:06.92,Default,,0,0,0,,Something is wrong?
+Dialogue: 0,0:10:07.00,0:10:09.12,Default,,0,0,0,,How will I find my friends\Nin this weather?
+Dialogue: 0,0:10:09.48,0:10:11.48,Default,,0,0,0,,You worry for your\Ncompanions.
+Dialogue: 0,0:10:11.64,0:10:13.36,Default,,0,0,0,,If they are as strong as you,
+Dialogue: 0,0:10:13.44,0:10:14.56,Default,,0,0,0,,they will endure.
+Dialogue: 0,0:10:14.64,0:10:15.68,Default,,0,0,0,,It is difficult...
+Dialogue: 0,0:10:16.16,0:10:17.24,Default,,0,0,0,,...not knowing.
+Dialogue: 0,0:10:17.80,0:10:19.80,Default,,0,0,0,,That is why we have faith.
+Dialogue: 0,0:10:19.88,0:10:20.88,Default,,0,0,0,,Are you hungry?
+Dialogue: 0,0:10:23.08,0:10:25.20,Default,,0,0,0,,{\i1}I hope you like pokhlebka.{\i0}
+Dialogue: 0,0:10:25.40,0:10:26.60,Default,,0,0,0,,Some people find it--
+Dialogue: 0,0:10:26.68,0:10:28.16,Default,,0,0,0,,Aah!
+Dialogue: 0,0:10:28.24,0:10:29.28,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:10:29.36,0:10:30.60,Default,,0,0,0,,May I have more?
+Dialogue: 0,0:10:31.28,0:10:32.60,Default,,0,0,0,,[alarm sounding]
+Dialogue: 0,0:10:32.68,0:10:34.24,Default,,0,0,0,,It is the proximity alert.
+Dialogue: 0,0:10:34.32,0:10:35.56,Default,,0,0,0,,Something approaches.
+Dialogue: 0,0:10:36.12,0:10:38.04,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:10:38.20,0:10:39.44,Default,,0,0,0,,The creature.
+Dialogue: 0,0:10:39.52,0:10:41.16,Default,,0,0,0,,We must go and stop it.
+Dialogue: 0,0:10:41.32,0:10:43.28,Default,,0,0,0,,Nothing can get inside here.
+Dialogue: 0,0:10:43.36,0:10:44.32,Default,,0,0,0,,We wait.
+Dialogue: 0,0:10:44.40,0:10:45.48,Default,,0,0,0,,Soon it will leave.
+Dialogue: 0,0:10:45.64,0:10:47.60,Default,,0,0,0,,That is unacceptable.
+Dialogue: 0,0:10:47.68,0:10:49.00,Default,,0,0,0,,It will only return to the city
+Dialogue: 0,0:10:49.08,0:10:50.56,Default,,0,0,0,,and cause more destruction.
+Dialogue: 0,0:10:50.64,0:10:53.16,Default,,0,0,0,,Destruction for which\Nyou will be blamed.
+Dialogue: 0,0:10:55.84,0:10:57.40,Default,,0,0,0,,It is the only way\Nto be safe.
+Dialogue: 0,0:10:57.48,0:10:58.44,Default,,0,0,0,,Iam sorry.
+Dialogue: 0,0:10:58.60,0:11:00.96,Default,,0,0,0,,You do not know sorry.
+Dialogue: 0,0:11:01.04,0:11:02.28,Default,,0,0,0,,You may choose not to help
+Dialogue: 0,0:11:02.36,0:11:03.52,Default,,0,0,0,,others and hide here like a
+Dialogue: 0,0:11:03.60,0:11:05.68,Default,,0,0,0,,one-winged fopnar, but it is my
+Dialogue: 0,0:11:05.77,0:11:08.17,Default,,0,0,0,,sworn duty to assist\Nthose in need.
+Dialogue: 0,0:11:08.24,0:11:10.44,Default,,0,0,0,,I care nothing for safe,\Nand I will not--
+Dialogue: 0,0:11:10.52,0:11:11.48,Default,,0,0,0,,Excuse me, please.
+Dialogue: 0,0:11:19.60,0:11:21.16,Default,,0,0,0,,Argh!
+Dialogue: 0,0:11:27.44,0:11:30.48,Default,,0,0,0,,You see, this is what\Nhappens to me.
+Dialogue: 0,0:11:31.28,0:11:33.56,Default,,0,0,0,,This is why I must stay here.
+Dialogue: 0,0:11:33.64,0:11:35.20,Default,,0,0,0,,But I cannot.
+Dialogue: 0,0:11:35.28,0:11:37.56,Default,,0,0,0,,You must let me pursue\Nthis creature.
+Dialogue: 0,0:11:37.64,0:11:39.92,Default,,0,0,0,,I will not let it harm\Nanyone else.
+Dialogue: 0,0:11:44.84,0:11:46.36,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:11:46.44,0:11:47.44,Default,,0,0,0,,Starfi re!
+Dialogue: 0,0:11:47.92,0:11:49.12,Default,,0,0,0,,My friends!
+Dialogue: 0,0:11:49.84,0:11:51.80,Default,,0,0,0,,How happy I am to see you!
+Dialogue: 0,0:11:51.96,0:11:54.08,Default,,0,0,0,,Ever think about a doorbell?
+Dialogue: 0,0:11:55.08,0:11:57.36,Default,,0,0,0,,This is great!\NI'm so hungry I could eat a...
+Dialogue: 0,0:11:57.92,0:11:59.16,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:59.24,0:12:01.08,Default,,0,0,0,,Maybe just a glass of\Nwater and a toothpick.
+Dialogue: 0,0:12:01.24,0:12:02.96,Default,,0,0,0,,Had it not been\Nfor Red Star...
+Dialogue: 0,0:12:03.04,0:12:04.80,Default,,0,0,0,,She would have been fine.
+Dialogue: 0,0:12:04.88,0:12:06.36,Default,,0,0,0,,Her people are most resilient.
+Dialogue: 0,0:12:06.52,0:12:08.28,Default,,0,0,0,,Your village thinks you've\Nbeen attacking it.
+Dialogue: 0,0:12:08.36,0:12:09.36,Default,,0,0,0,,Why?
+Dialogue: 0,0:12:09.76,0:12:11.76,Default,,0,0,0,,You must understand\Nhow I came to be.
+Dialogue: 0,0:12:13.84,0:12:15.04,Default,,0,0,0,,{\i1}The life I had before was{\i0} a
+Dialogue: 0,0:12:15.12,0:12:17.40,Default,,0,0,0,,{\i1}difficult one,\Nbut suited me well.{\i0}
+Dialogue: 0,0:12:18.20,0:12:20.68,Default,,0,0,0,,{\i1}I was chosen to be\Npart of an experiment.{\i0}
+Dialogue: 0,0:12:21.24,0:12:22.24,Default,,0,0,0,,{\i1}The security force wished to{\i0}
+Dialogue: 0,0:12:22.32,0:12:24.72,Default,,0,0,0,,{\i1}create the perfect soldier.{\i0}
+Dialogue: 0,0:12:26.60,0:12:30.36,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:52.00,0:12:54.04,Default,,0,0,0,,{\i1}They had much hope for me.{\i0}
+Dialogue: 0,0:12:55.56,0:12:57.72,Default,,0,0,0,,{\i1}And at first,\Nit seemed successful.{\i0}
+Dialogue: 0,0:12:59.24,0:13:03.08,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:13:06.04,0:13:08.08,Default,,0,0,0,,{\i1}There was, however,\Nan unexpected side effect...{\i0}
+Dialogue: 0,0:13:08.96,0:13:10.48,Default,,0,0,0,,{\i1}...this power inside me.{\i0}
+Dialogue: 0,0:13:13.76,0:13:15.96,Default,,0,0,0,,{\i1}A power I could not contain.{\i0}
+Dialogue: 0,0:13:21.76,0:13:23.72,Default,,0,0,0,,I have been here ever since.
+Dialogue: 0,0:13:23.80,0:13:25.84,Default,,0,0,0,,Memories have long lives.
+Dialogue: 0,0:13:25.93,0:13:27.41,Default,,0,0,0,,My people have not forgotten.
+Dialogue: 0,0:13:27.56,0:13:29.68,Default,,0,0,0,,You must get lonely\Nhere by yourself.
+Dialogue: 0,0:13:30.00,0:13:32.24,Default,,0,0,0,,It is a small price to pay.
+Dialogue: 0,0:13:32.32,0:13:34.44,Default,,0,0,0,,Come, there is something\NI wish you to see.
+Dialogue: 0,0:13:38.36,0:13:41.28,Default,,0,0,0,,Every day, I must shed my power.
+Dialogue: 0,0:13:41.36,0:13:42.80,Default,,0,0,0,,Here it is saved.
+Dialogue: 0,0:13:42.88,0:13:44.72,Default,,0,0,0,,You could light an entire\Ncity with all of this.
+Dialogue: 0,0:13:45.40,0:13:47.04,Default,,0,0,0,,And yet, they would never\Naccept
+Dialogue: 0,0:13:47.48,0:13:48.80,Default,,0,0,0,,You must use your ability to
+Dialogue: 0,0:13:48.88,0:13:50.12,Default,,0,0,0,,help people.
+Dialogue: 0,0:13:50.20,0:13:51.64,Default,,0,0,0,,We will assist you.
+Dialogue: 0,0:13:51.72,0:13:53.60,Default,,0,0,0,,There is no need to\Nhide any longer.
+Dialogue: 0,0:13:54.24,0:13:55.60,Default,,0,0,0,,It is a good wish, but
+Dialogue: 0,0:13:56.20,0:13:58.32,Default,,0,0,0,,here I am contained.
+Dialogue: 0,0:13:58.40,0:13:59.56,Default,,0,0,0,,As long as I'm in this place,
+Dialogue: 0,0:13:59.64,0:14:01.20,Default,,0,0,0,,the world is safe from me.
+Dialogue: 0,0:14:01.28,0:14:02.24,Default,,0,0,0,,Red Star, there is something
+Dialogue: 0,0:14:02.32,0:14:03.16,Default,,0,0,0,,you should know.
+Dialogue: 0,0:14:03.24,0:14:06.00,Default,,0,0,0,,[alarm sounding]
+Dialogue: 0,0:14:07.04,0:14:09.04,Default,,0,0,0,,That would be the doorbell.
+Dialogue: 0,0:14:09.16,0:14:11.72,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:14:13.72,0:14:15.20,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:14:16.24,0:14:18.16,Default,,0,0,0,,Just nobody touch it!
+Dialogue: 0,0:14:35.72,0:14:37.36,Default,,0,0,0,,You want to end up like that?
+Dialogue: 0,0:14:39.68,0:14:41.08,Default,,0,0,0,,We have to do something!
+Dialogue: 0,0:14:41.44,0:14:42.76,Default,,0,0,0,,Red Star, please,
+Dialogue: 0,0:14:42.84,0:14:44.20,Default,,0,0,0,,you must help us!
+Dialogue: 0,0:14:48.76,0:14:49.80,Default,,0,0,0,,Aah!
+Dialogue: 0,0:14:49.88,0:14:51.92,Default,,0,0,0,,You will not harm my friends.
+Dialogue: 0,0:14:58.40,0:15:00.20,Default,,0,0,0,,So, what part of perfect
+Dialogue: 0,0:15:00.28,0:15:02.12,Default,,0,0,0,,soldier did they get wrong?
+Dialogue: 0,0:15:03.28,0:15:05.40,Default,,0,0,0,,Argh!
+Dialogue: 0,0:15:05.48,0:15:06.44,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:15:06.52,0:15:08.68,Default,,0,0,0,,I cannot continue.
+Dialogue: 0,0:15:14.76,0:15:17.72,Default,,0,0,0,,Aah!
+Dialogue: 0,0:15:31.20,0:15:32.40,Default,,0,0,0,,This won't turn out good.
+Dialogue: 0,0:15:40.64,0:15:41.92,Default,,0,0,0,,Now you understand?
+Dialogue: 0,0:15:42.76,0:15:44.80,Default,,0,0,0,,I cannot control\Nwhat is inside me.
+Dialogue: 0,0:15:45.28,0:15:46.84,Default,,0,0,0,,Here I am contained.
+Dialogue: 0,0:15:46.92,0:15:48.16,Default,,0,0,0,,But you're not.
+Dialogue: 0,0:15:51.08,0:15:52.56,Default,,0,0,0,,There's a leak, Red Star.
+Dialogue: 0,0:15:52.64,0:15:54.12,Default,,0,0,0,,That creature...
+Dialogue: 0,0:15:54.20,0:15:55.28,Default,,0,0,0,,It came from you.
+Dialogue: 0,0:16:02.84,0:16:05.28,Default,,0,0,0,,I was a fool to think I could\Nhave prevented this.
+Dialogue: 0,0:16:05.72,0:16:07.80,Default,,0,0,0,,There were microscopic\Ncracks in the power conduit.
+Dialogue: 0,0:16:07.96,0:16:09.56,Default,,0,0,0,,There was no way\Nyou could've known.
+Dialogue: 0,0:16:09.64,0:16:12.00,Default,,0,0,0,,All of my anger,\Nall of my fear.
+Dialogue: 0,0:16:12.08,0:16:14.64,Default,,0,0,0,,When I release power,\NI free these things as well.
+Dialogue: 0,0:16:15.52,0:16:16.80,Default,,0,0,0,,Now it has taken form.
+Dialogue: 0,0:16:17.12,0:16:19.04,Default,,0,0,0,,Then you will help\Nus to stop it.
+Dialogue: 0,0:16:19.44,0:16:20.64,Default,,0,0,0,,But how?
+Dialogue: 0,0:16:20.72,0:16:22.72,Default,,0,0,0,,Iam not like you, Starfire.
+Dialogue: 0,0:16:22.80,0:16:25.04,Default,,0,0,0,,Mine is a powerl\Ncannot keep inside.
+Dialogue: 0,0:16:25.45,0:16:26.65,Default,,0,0,0,,Then do not.
+Dialogue: 0,0:16:26.96,0:16:28.92,Default,,0,0,0,,The greater the struggle against
+Dialogue: 0,0:16:29.00,0:16:31.20,Default,,0,0,0,,your power, the more it resists.
+Dialogue: 0,0:16:31.36,0:16:33.24,Default,,0,0,0,,Embrace what you have inside.
+Dialogue: 0,0:16:33.32,0:16:34.72,Default,,0,0,0,,Let it become you.
+Dialogue: 0,0:16:34.80,0:16:37.00,Default,,0,0,0,,And you will find what\Nyou were meant to be.
+Dialogue: 0,0:16:38.96,0:16:39.92,Default,,0,0,0,,Iwill join you.
+Dialogue: 0,0:16:40.24,0:16:41.20,Default,,0,0,0,,Does anyone know how we're
+Dialogue: 0,0:16:41.28,0:16:42.48,Default,,0,0,0,,gonna chase after that thing in
+Dialogue: 0,0:16:42.56,0:16:43.80,Default,,0,0,0,,all this snow, 'cause I could
+Dialogue: 0,0:16:43.88,0:16:45.84,Default,,0,0,0,,tell you right now I'm\Nnot pulling a sled.
+Dialogue: 0,0:16:50.92,0:16:52.12,Default,,0,0,0,,You built these?
+Dialogue: 0,0:16:52.20,0:16:54.16,Default,,0,0,0,,I have much free time.
+Dialogue: 0,0:16:55.04,0:16:56.00,Default,,0,0,0,,Sweet!
+Dialogue: 0,0:16:56.17,0:16:57.65,Default,,0,0,0,,This one has lasers.
+Dialogue: 0,0:16:57.72,0:17:00.12,Default,,0,0,0,,This one is mine.
+Dialogue: 0,0:17:00.20,0:17:01.48,Default,,0,0,0,,Figures.
+Dialogue: 0,0:17:05.48,0:17:06.44,Default,,0,0,0,,You know, Red Star,
+Dialogue: 0,0:17:06.52,0:17:08.24,Default,,0,0,0,,even if you have to be by yourself,
+Dialogue: 0,0:17:08.32,0:17:09.92,Default,,0,0,0,,it doesn't mean you\Nneed to be alone.
+Dialogue: 0,0:17:10.00,0:17:11.60,Default,,0,0,0,,We're glad to have you\Nas part of the team.
+Dialogue: 0,0:17:15.32,0:17:16.76,Default,,0,0,0,,We will be victorious.
+Dialogue: 0,0:17:16.84,0:17:18.28,Default,,0,0,0,,This I know.
+Dialogue: 0,0:17:23.76,0:17:25.52,Default,,0,0,0,,Shouldn't there be\Nan "on" switch?
+Dialogue: 0,0:17:26.72,0:17:27.72,Default,,0,0,0,,Aah!
+Dialogue: 0,0:17:36.12,0:17:38.16,Default,,0,0,0,,Quickly, take shelter!
+Dialogue: 0,0:17:43.76,0:17:45.12,Default,,0,0,0,,Red Star?
+Dialogue: 0,0:17:45.28,0:17:47.52,Default,,0,0,0,,I made a promise never\Nto return here.
+Dialogue: 0,0:17:48.28,0:17:49.72,Default,,0,0,0,,I will not be welcome.
+Dialogue: 0,0:17:49.80,0:17:51.40,Default,,0,0,0,,You are a good person.
+Dialogue: 0,0:17:51.48,0:17:52.44,Default,,0,0,0,,They will see.
+Dialogue: 0,0:17:54.28,0:17:56.32,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:17:57.52,0:17:59.08,Default,,0,0,0,,We must go.
+Dialogue: 0,0:18:03.32,0:18:04.72,Default,,0,0,0,,He heads for our power plant.
+Dialogue: 0,0:18:04.88,0:18:05.96,Default,,0,0,0,,Please hurry!
+Dialogue: 0,0:18:06.04,0:18:07.16,Default,,0,0,0,,It is all we have left.
+Dialogue: 0,0:18:07.84,0:18:09.28,Default,,0,0,0,,There's something you need to\Nknow.
+Dialogue: 0,0:18:09.36,0:18:11.40,Default,,0,0,0,,This creature,\Nit's not who you think.
+Dialogue: 0,0:18:13.60,0:18:16.36,Default,,0,0,0,,How dare you return?
+Dialogue: 0,0:18:16.44,0:18:18.04,Default,,0,0,0,,Have you no shame?
+Dialogue: 0,0:18:19.84,0:18:20.92,Default,,0,0,0,,I come to help.
+Dialogue: 0,0:18:21.24,0:18:23.52,Default,,0,0,0,,Every day I live\Nwith what you did.
+Dialogue: 0,0:18:23.92,0:18:25.24,Default,,0,0,0,,Look at what you have caused!
+Dialogue: 0,0:18:25.56,0:18:26.84,Default,,0,0,0,,You will go at once.
+Dialogue: 0,0:18:28.16,0:18:29.56,Default,,0,0,0,,He will do no such thing.
+Dialogue: 0,0:18:29.68,0:18:31.64,Default,,0,0,0,,If you wish to make him go,
+Dialogue: 0,0:18:31.72,0:18:32.68,Default,,0,0,0,,you will answer to me.
+Dialogue: 0,0:18:34.96,0:18:37.24,Default,,0,0,0,,Red Star is not the\Nonly one to blame.
+Dialogue: 0,0:18:40.56,0:18:42.52,Default,,0,0,0,,Iam sorry to have failed you...
+Dialogue: 0,0:18:42.84,0:18:43.80,Default,,0,0,0,,General.
+Dialogue: 0,0:18:46.12,0:18:48.00,Default,,0,0,0,,Captain Kovar...
+Dialogue: 0,0:18:49.40,0:18:50.44,Default,,0,0,0,,Do your best.
+Dialogue: 0,0:18:51.92,0:18:54.32,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:19:00.84,0:19:02.20,Default,,0,0,0,,Think again.
+Dialogue: 0,0:19:09.44,0:19:10.60,Default,,0,0,0,,You remember me?
+Dialogue: 0,0:19:19.56,0:19:20.68,Default,,0,0,0,,Aah!
+Dialogue: 0,0:19:30.32,0:19:32.16,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:38.84,0:19:40.88,Default,,0,0,0,,Starfire, stay back!
+Dialogue: 0,0:19:40.96,0:19:42.40,Default,,0,0,0,,You need our assistance.
+Dialogue: 0,0:19:43.24,0:19:45.76,Default,,0,0,0,,No, it is too dangerous.\NGet away.
+Dialogue: 0,0:19:49.08,0:19:52.16,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:58.28,0:20:00.12,Default,,0,0,0,,That thing can't\Nhandle the power.
+Dialogue: 0,0:20:00.28,0:20:02.52,Default,,0,0,0,,It's gonna go critical.
+Dialogue: 0,0:20:04.33,0:20:05.37,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:20:12.32,0:20:14.44,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:20:16.76,0:20:19.12,Default,,0,0,0,,Red Star, you have succeeded.
+Dialogue: 0,0:20:19.28,0:20:21.64,Default,,0,0,0,,Something inside of me...
+Dialogue: 0,0:20:21.72,0:20:23.72,Default,,0,0,0,,It is changing.
+Dialogue: 0,0:20:23.80,0:20:25.04,Default,,0,0,0,,You must take me from here.
+Dialogue: 0,0:20:25.12,0:20:26.12,Default,,0,0,0,,Far away.
+Dialogue: 0,0:20:26.72,0:20:28.24,Default,,0,0,0,,Do you understand\Nwhat this means?
+Dialogue: 0,0:20:29.04,0:20:30.76,Default,,0,0,0,,We must go.
+Dialogue: 0,0:20:31.16,0:20:32.64,Default,,0,0,0,,Do not worry, my friends.
+Dialogue: 0,0:20:33.36,0:20:34.84,Default,,0,0,0,,I have no more need to be alone.
+Dialogue: 0,0:21:17.84,0:21:19.48,Default,,0,0,0,,Aren't you cold?
+Dialogue: 0,0:21:19.56,0:21:21.72,Default,,0,0,0,,No, not anymore.
+Dialogue: 0,0:21:24.16,0:21:27.56,Default,,0,0,0,,You did a good thing,\NStarfire, helping him.
+Dialogue: 0,0:21:27.64,0:21:29.16,Default,,0,0,0,,I believe he will return our
+Dialogue: 0,0:21:29.24,0:21:32.72,Default,,0,0,0,,kindness... someday.
+Dialogue: 0,0:21:35.64,0:21:37.56,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:21:46.68,0:21:49.56,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:49.64,0:21:52.40,Default,,0,0,0,,{\i1}IJ' Teen Titans, let's go H'{\i0}
+Dialogue: 0,0:21:52.48,0:21:55.16,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:55.24,0:21:57.84,Default,,0,0,0,,{\i1}IJ' Teen Titans, let's go H'{\i0}
+Dialogue: 0,0:21:57.92,0:22:00.56,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:00.64,0:22:03.52,Default,,0,0,0,,{\i1}IJ' Teen Titans, let's go H'{\i0}
